@@ -1,0 +1,30 @@
+﻿@model _24dh113630_LTW.Models.Category
+
+@{
+    ViewBag.Title = "Delete";
+    Layout = "~/Areas/Admin/Views/Shared/AdminLayout_.cshtml";
+}
+
+<h2 class="bg-success"> Xóa Danh Mục</h2>
+
+    @using (Html.BeginForm())
+    {  
+        @Html.AntiForgeryToken()
+        <div class=" form-horizontal">
+            <hr />
+<div class="form-group">
+    <div class="control-label col-md-2 col-md-10"> 
+   <h4>Bạn Thực Sự Muốn Xóa Danh Mục Này À </h4>
+        @*Hiển Thị Giá Trị Của Category*@
+        @Html.DisplayFor(model => model.CategoryName)
+    </div>
+    <div class="form-group">
+        <div class="col-md-offset-2 col-md-10">
+            <input type="submit" value="Xóa" class="btn btn-primary" /> |
+            @Html.ActionLink("Quay lại Danh Sách", "Index", null, new { @class = "btn btn-primary" })
+        </div>
+    </div>
+    </div>
+            </div>
+    }
+    
